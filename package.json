@@ -8,7 +8,7 @@
     "node": ">=20.0.0"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "https://github.com/supreme-Lord2/JuneX-baileys/archive/refs/heads/dist.tar.gz?v=1.4.10",
+    "@whiskeysockets/baileys": "https://github.com/supreme-Lord2/JuneX-baileys/archive/refs/heads/dist.tar.gz?v=1.4.11",
     "javascript-obfuscator": "^4.1.1"
   }
 }
