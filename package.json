@@ -8,7 +8,7 @@
     "node": ">=20.0.0"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "npm:junexbaileys@1.4.6",
+    "@whiskeysockets/baileys": "npm:junexbaileys@1.4.7",
     "javascript-obfuscator": "^4.1.1"
   }
 }
