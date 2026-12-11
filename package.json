@@ -4,6 +4,9 @@
   "private": true,
   "description": "Build manifest for the .wdp runtime (June-X Ultra). WhatsApp authentication uses multi-file auth state in ./session with pairing-code and QR login and an exponential reconnect policy.",
   "license": "MIT",
+  "scripts": {
+    "start": "node index.js"
+  },
   "engines": {
     "node": ">=20.0.0"
   },
